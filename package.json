@@ -1,0 +1,28 @@
+{
+  "name": "intro-to-backend",
+  "version": "1.0.0",
+  "description": "this project if for th e tutorial of intro to backend",
+  "main": "backend/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "(https://github.com/olaknowsbest/intro-to-backend)"
+  },
+  "author": "olaribigbe",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/olaknowsbest/intro-to-backend/issues"
+  },
+  "homepage": "https://github.com/olaknowsbest/intro-to-backend#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.20.1",
+    "nodemon": "^3.1.11"
+  }
+}
